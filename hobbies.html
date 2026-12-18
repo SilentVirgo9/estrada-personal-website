@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Personal Website</title>
+<meta charset="UTF-8>
+
+<meta name="viewport" 
+	content="width=device-width, initial-scale=1.0">
+
+<meta name="author"
+	content="Estrada, Andre A.">
+
+<meta name="description"
+	content="This is a personal website for school purposes only :>">
+	
+<style>
+* {
+box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    padding: 10px;
+    background-color: #B9E8D0;
+}
+
+
+/* Header/Blog Title */
+.header {
+    padding: 30px;
+    text-align: center;
+    background: #D9F7FA;
+    color: #263238;
+	border-radius: 8px;
+}
+
+.header h1 {
+font-size: 50px;
+}
+
+/* Style the top navigation bar */
+.topnav {
+    overflow: hidden;
+    background-color: #263238;
+}
+
+/* Style the topnav links */
+.topnav a {
+float: left;
+display: block;
+color: #f2f2f2;
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+
+/* Change color on hover */
+.topnav a:hover {
+    background-color: #D9F7FA;
+    color: #263238;
+}
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {
+float: left;
+width: 100%;
+}
+
+/* Fake image */
+.fakeimg {
+    background-color: #B9E8D0;
+    width: 100%;
+    padding: 20px;
+}
+
+img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border: 6px solid #263238;
+    border-radius: 5px;
+}
+
+/* Add a card effect for articles */
+.card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    margin-top: 20px;
+    border: 3px solid #263238;
+    border-radius: 8px;
+}
+
+.leftcolumn .card:last-child {
+    margin-bottom: 30px;
+}
+
+/* Clear floats after the columns */
+.row {
+    display: flow-root;
+    margin-bottom: 30px;
+}
+
+/* Footer */
+.footer {
+    clear: both;
+    display: block;
+    margin-top: 60px;
+    padding: 20px;
+    text-align: center;
+    background-color: #263238;
+    color: #D9F7FA;
+	border-radius: 8px;
+}
+
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 800px) {
+.leftcolumn, .rightcolumn {
+width: 100%;
+padding: 0;
+}
+}
+
+/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+@media screen and (max-width: 400px) {
+.topnav a {
+float: none;
+width: 100%;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+
+<h1>Things I enjoy doing</h1>
+<p>This may be a lot</p>
+</div>
+
+<div class="topnav">
+<a href="index.html">Home</a>
+<a href="hobbies.html">Hobbies</a>
+<a href="favorites.html">Favorites</a>
+<a href="about.html" style="float:right">About Me</a>
+</div>
+
+<div class="row">
+
+<div class="leftcolumn">
+
+<div class="card">
+<h2>Listening to Music</h2>
+<h5>EDM / Future Bass</h5>
+<div><img src="music.jpg" alt="Awake - MitiS thumbnail">
+</div>
+<p>Music is always there with me in everything I do.</p>
+<p>Future Bass genres always hype me up and some of my favorite channels are MitiS, Ampyx, Nurko, and William Black!</p>
+</div>
+
+<div class="card">
+<h2>Rhythm Games</h2>
+<h5>These are one of my most favorite hobby</h5>
+<div><img src="rhythmgame.jpg" alt="Sticks and Stones">
+</div>
+<p>I really love challenging games that test my limits</p>
+<p>Rhythm Plus, Gemoetry Dash, and Friday Night Funkin' are games that are quite difficult to play but I somehow nailed it!</p>
+</div>
+
+<div class="card">
+<h2>Doodling</h2>
+<h5>Can't live without it</h5>
+<div><img src="doodling.jpg" alt="doodles">
+</div>
+<p>Doodling has been my hobby ever since I met my high school friends.</p>
+<p>We often draw random stuff and often showcase our different styles, I often draw realistic ones and I'm good in shading too!</p>
+</div>
+
+<div class="card">
+<h2>Admiring Nature</h2>
+<h5>Include questioning too ahahaha</h5>
+<div><img src="nature.jpg" alt="just nature"
+</div>
+<p>I'm the type of person who finds comfort in nature and I love the calm breeze in provincial areas</p>
+<p>The clouds often tell me when to go out, but I love playing in the rain so why not.</p>
+</div>
+</div>  
+</div>  
+
+<div class="footer">
+    <h2>My Website :> | Created by: Estrada, Andre Antiquin</h2>
+</div>
+
+</body>
+</html>
